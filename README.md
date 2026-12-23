@@ -37,6 +37,11 @@ sh <(wget -O - https://raw.githubusercontent.com/gegemon2012/domain-routing-open
 
 # Скрипт для установки Get domains AWG 3.1 (ipset)
 ```
+sh <(wget -O - https://raw.githubusercontent.com/gegemon2012/domain-routing-openwrt/refs/heads/master/getdomains-install3.sh)
+```
+
+# Скрипт для установки Get domains AWG 3.1 (ipset) V2
+```
 sh <(wget -O - https://raw.githubusercontent.com/gegemon2012/domain-routing-openwrt/refs/heads/master/getdomains-install3.1.sh)
 ```
 
