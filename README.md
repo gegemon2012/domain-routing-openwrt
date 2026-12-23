@@ -40,7 +40,7 @@ sh <(wget -O - https://raw.githubusercontent.com/gegemon2012/domain-routing-open
 sh <(wget -O - https://raw.githubusercontent.com/gegemon2012/domain-routing-openwrt/refs/heads/master/getdomains-install3.1.sh)
 ```
 
-# Скрипт для установки и/или удаления гостевого WIFI
+# Скрипт для установки/удаления гостевого WIFI
 Установка:
 ```
 sh <(wget -O - https://raw.githubusercontent.com/gegemon2012/domain-routing-openwrt/refs/heads/master/guest_wifi.sh) start
