@@ -776,11 +776,23 @@ add_internal_wg() {
         uci add dhcp ipset
         uci add_list dhcp.@ipset[-1].name='vpn_domains_internal'
         uci add_list dhcp.@ipset[-1].domain='youtube.com'
-        uci add_list dhcp.@ipset[-1].domain='googlevideo.com'
-        uci add_list dhcp.@ipset[-1].domain='youtubekids.com'
-        uci add_list dhcp.@ipset[-1].domain='googleapis.com'
-        uci add_list dhcp.@ipset[-1].domain='ytimg.com'
-        uci add_list dhcp.@ipset[-1].domain='ggpht.com'
+		uci add_list dhcp.@ipset[-1].domain='ytimg.com'
+		uci add_list dhcp.@ipset[-1].domain='yting.com'
+		uci add_list dhcp.@ipset[-1].domain='ggpht.com'
+		uci add_list dhcp.@ipset[-1].domain='googlevideo.com'
+		uci add_list dhcp.@ipset[-1].domain='youtubekids.com'
+		uci add_list dhcp.@ipset[-1].domain='youtu.be'
+		uci add_list dhcp.@ipset[-1].domain='yt.be'
+		uci add_list dhcp.@ipset[-1].domain='youtube-nocookie.com'
+		uci add_list dhcp.@ipset[-1].domain='wide-youtube.l.google.com'
+		uci add_list dhcp.@ipset[-1].domain='ytimg.l.google.com'
+		uci add_list dhcp.@ipset[-1].domain='youtubei.googleapis.com'
+		uci add_list dhcp.@ipset[-1].domain='youtubeembeddedplayer.googleapis.com'
+		uci add_list dhcp.@ipset[-1].domain='youtube-ui.l.google.com'
+		uci add_list dhcp.@ipset[-1].domain='yt-video-upload.l.google.com'
+		uci add_list dhcp.@ipset[-1].domain='jnn-pa.googleapis.com'
+		uci add_list dhcp.@ipset[-1].domain='returnyoutubedislikeapi.com'
+		uci add_list dhcp.@ipset[-1].domain='yt3.googleusercontent.com'
         uci commit dhcp
     fi
     sed -i "/done/a sed -i '/youtube.com\\\|ytimg.com\\\|ggpht.com\\\|googlevideo.com\\\|googleapis.com\\\|youtubekids.com/d' /tmp/dnsmasq.d/domains.lst" "/etc/init.d/getdomains"
