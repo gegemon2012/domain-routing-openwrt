@@ -23,7 +23,12 @@ CONTAINER=""
 die() { echo -e "${RED}[ERROR]${NC} $*" >&2; echo "[$(date '+%F %T')] ERROR: $*" >>"$WARP_LOG"; exit 1; }
 log() { echo "[$(date '+%F %T')] $*" >>"$WARP_LOG"; }
 
-check_root() { [[ $EUID -ne 0 ]] && die "Запустите от root"; }
+check_root() {
+    if [[ $EUID -ne 0 ]]; then
+        die "Запустите от root"
+    fi
+    return 0
+}
 
 check_deps() {
     local need=(curl jq sha256sum docker gpg)
