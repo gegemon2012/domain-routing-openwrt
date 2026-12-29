@@ -70,7 +70,7 @@ sh <(wget -O - https://raw.githubusercontent.com/gegemon2012/domain-routing-open
 sh <(wget -O - https://raw.githubusercontent.com/gegemon2012/domain-routing-openwrt/refs/heads/master/ruantiblock-tor-snowflake.sh)
 ```
 
-# Скрипт для установки WARP Manager (test)
+# Скрипт для установки WARP Manager
 ```
 bash <(curl -fsSL https://raw.githubusercontent.com/gegemon2012/domain-routing-openwrt/refs/heads/master/warp.sh)
 ```
